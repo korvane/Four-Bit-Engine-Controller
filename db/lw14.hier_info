@@ -1,0 +1,17 @@
+|engine
+clk => Q[0].CLK
+clk => Q[1].CLK
+clk => Q[2].CLK
+clk => Q[3].CLK
+clk => Q[4].CLK
+rst => Q[0].ACLR
+rst => Q[1].ACLR
+rst => Q[2].ACLR
+rst => Q[3].ACLR
+rst => Q[4].ACLR
+y3 << YBUS.DB_MAX_OUTPUT_PORT_TYPE
+y2 << YBUS.DB_MAX_OUTPUT_PORT_TYPE
+y1 << YBUS.DB_MAX_OUTPUT_PORT_TYPE
+y0 << YBUS.DB_MAX_OUTPUT_PORT_TYPE
+
+
